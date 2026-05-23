@@ -1,0 +1,11 @@
+{
+  "storeName": "Q6 Store",
+  "theme": "blue-black",
+  "products": [
+    {"name": "كرسي كود 20 يوم", "price": 10, "currency": "USD"},
+    {"name": "3 أيام", "price": 15, "currency": "USD"},
+    {"name": "Modern 1", "price": 20, "currency": "USD"},
+    {"name": "Modern 2", "price": 25, "currency": "USD"},
+    {"name": "Modern 3", "price": 30, "currency": "USD"}
+  ]
+}
